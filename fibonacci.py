@@ -1,0 +1,22 @@
+# Python Program to print Fibonacci sequence
+
+# taking input from user
+n = int(input("Enter the number of terms: "))
+
+# first two Fibonacci numbers
+a = 0
+b = 1
+
+print("Fibonacci Sequence:")
+
+if n <= 0:
+    print("Please enter a positive number")
+elif n == 1:
+    print(a)
+else:
+    print(a, b, end=" ")
+    for i in range(2, n):
+        c = a + b
+        print(c, end=" ")
+        a = b
+        b = c
